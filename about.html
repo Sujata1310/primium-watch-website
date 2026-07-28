@@ -1,0 +1,2795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Luxiry — Swiss Luxury Watch Brand. Discover our 170+ year heritage of precision craftsmanship and timeless elegance.">
+    <meta name="keywords" content="about luxiry, swiss watch brand, luxury watch heritage, watchmaking history">
+    <meta name="author" content="Luxiry">
+    <title>About Us — Luxiry Swiss Luxury Watches</title>
+
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Inter:wght@200;300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==========================================
+                   CSS VARIABLES - LUXURY DESIGN SYSTEM
+                   ========================================== */
+        :root {
+            --jet-black: #0a0a0a;
+            --matte-black: #1a1a1a;
+            --charcoal: #2d2d2d;
+            --graphite: #3d3d3d;
+            --dark-grey: #6b6b6b;
+            --warm-white: #f5f0eb;
+            --champagne-gold: #d4af37;
+            --luxury-gold: #c9a84c;
+            --silver: #c0c0c0;
+            --dark-bronze: #8b7355;
+            --pure-white: #ffffff;
+            --glass-bg: rgba(10, 10, 10, 0.85);
+            --glass-border: rgba(255, 255, 255, 0.08);
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Inter', sans-serif;
+            --font-editorial: 'Cormorant Garamond', serif;
+            --transition-smooth: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            --transition-fast: all 0.3s ease;
+            --shadow-luxury: 0 20px 60px rgba(0, 0, 0, 0.3);
+            --shadow-gold: 0 10px 40px rgba(212, 175, 55, 0.15);
+            --gold-gradient: linear-gradient(135deg, #d4af37 0%, #c9a84c 50%, #b8962f 100%);
+            --dark-gradient: linear-gradient(180deg, #0a0a0a 0%, #1a1a1a 50%, #0a0a0a 100%);
+        }
+
+        /* ==========================================
+                   BASE STYLES
+                   ========================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--jet-black);
+            color: var(--warm-white);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        ::selection {
+            background: var(--champagne-gold);
+            color: var(--jet-black);
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--jet-black);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--champagne-gold);
+            border-radius: 3px;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .section-padding {
+            padding: 120px 0;
+        }
+
+        .section-title {
+            font-family: var(--font-heading);
+            font-size: 3.5rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-subtitle {
+            font-family: var(--font-editorial);
+            font-size: 1.2rem;
+            color: var(--champagne-gold);
+            text-transform: uppercase;
+            letter-spacing: 6px;
+            font-weight: 300;
+            margin-bottom: 1rem;
+        }
+
+        .gold-text {
+            color: var(--champagne-gold) !important;
+        }
+
+        .gold-border {
+            border-color: var(--champagne-gold) !important;
+        }
+
+        .gold-bg {
+            background: var(--gold-gradient) !important;
+        }
+
+        .text-gold {
+            color: var(--champagne-gold) !important;
+        }
+
+        .bg-matte {
+            background-color: var(--matte-black) !important;
+        }
+
+        .bg-dark-luxury {
+            background-color: var(--jet-black) !important;
+        }
+
+        .gold-btn {
+            background: var(--gold-gradient);
+            color: var(--jet-black);
+            border: none;
+            padding: 16px 48px;
+            font-family: var(--font-body);
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            border-radius: 0;
+            transition: var(--transition-smooth);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .gold-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-gold);
+            color: var(--jet-black);
+        }
+
+        .gold-btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+
+        .gold-btn:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+
+        .outline-btn {
+            background: transparent;
+            color: var(--warm-white);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 16px 48px;
+            font-family: var(--font-body);
+            font-weight: 500;
+            font-size: 0.8rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            border-radius: 0;
+            transition: var(--transition-smooth);
+        }
+
+        .outline-btn:hover {
+            background: var(--warm-white);
+            color: var(--jet-black);
+            border-color: var(--warm-white);
+        }
+
+        /* ==========================================
+                   LOADING SCREEN
+                   ========================================== */
+        #loading-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--jet-black);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 10000;
+            transition: opacity 0.8s ease, visibility 0.8s ease;
+        }
+
+        #loading-screen.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .loading-logo {
+            font-family: var(--font-heading);
+            font-size: 4rem;
+            font-weight: 700;
+            letter-spacing: 12px;
+            color: var(--warm-white);
+            margin-bottom: 2rem;
+            opacity: 0;
+            animation: loadingLogoIn 1.5s ease forwards;
+        }
+
+        .loading-logo span {
+            color: var(--champagne-gold);
+        }
+
+        @keyframes loadingLogoIn {
+            0% {
+                opacity: 0;
+                transform: scale(0.8) translateY(20px);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+
+        .loading-tagline {
+            font-family: var(--font-editorial);
+            font-size: 1.2rem;
+            color: var(--dark-grey);
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            margin-bottom: 3rem;
+            opacity: 0;
+            animation: loadingFadeIn 1.5s ease 0.5s forwards;
+        }
+
+        @keyframes loadingFadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .loading-bar-container {
+            width: 240px;
+            height: 2px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 2px;
+            overflow: hidden;
+            opacity: 0;
+            animation: loadingFadeIn 0.5s ease 1s forwards;
+        }
+
+        .loading-bar {
+            width: 0%;
+            height: 100%;
+            background: var(--gold-gradient);
+            transition: width 0.3s ease;
+            border-radius: 2px;
+        }
+
+        .loading-percent {
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            color: var(--dark-grey);
+            letter-spacing: 4px;
+            margin-top: 1rem;
+            opacity: 0;
+            animation: loadingFadeIn 0.5s ease 1s forwards;
+        }
+
+        /* ==========================================
+                   NAVBAR
+                   ========================================== */
+        .main-navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 9999;
+            padding: 20px 0;
+            transition: var(--transition-smooth);
+            background: transparent;
+        }
+
+        .main-navbar.scrolled {
+            background: var(--glass-bg);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--glass-border);
+            padding: 12px 0;
+        }
+
+        .navbar-brand.luxury-brand {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--warm-white);
+            letter-spacing: 6px;
+        }
+
+        .navbar-brand.luxury-brand span {
+            color: var(--champagne-gold);
+        }
+
+        .nav-link.luxury-link {
+            font-family: var(--font-body);
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.7);
+            padding: 8px 16px !important;
+            transition: var(--transition-fast);
+            position: relative;
+        }
+
+        .nav-link.luxury-link:hover,
+        .nav-link.luxury-link.active {
+            color: var(--champagne-gold);
+        }
+
+        .nav-link.luxury-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 16px;
+            right: 16px;
+            height: 1px;
+            background: var(--champagne-gold);
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+
+        .nav-link.luxury-link:hover::after,
+        .nav-link.luxury-link.active::after {
+            transform: scaleX(1);
+        }
+
+        .nav-icon-btn {
+            background: none;
+            border: none;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 1.2rem;
+            padding: 8px 12px;
+            transition: var(--transition-fast);
+            position: relative;
+        }
+
+        .nav-icon-btn:hover {
+            color: var(--champagne-gold);
+        }
+
+        .cart-badge {
+            position: absolute;
+            top: 2px;
+            right: 4px;
+            background: var(--champagne-gold);
+            color: var(--jet-black);
+            font-size: 0.6rem;
+            font-weight: 700;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Mega Menu */
+        .mega-menu {
+            background: rgba(10, 10, 10, 0.98) !important;
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            border-radius: 0 0 30px 30px;
+            padding: 40px;
+            margin-top: 0 !important;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.9) !important;
+            border-top: 1px solid rgba(212, 175, 55, 0.3) !important;
+            border-bottom: 2px solid rgba(212, 175, 55, 0.5) !important;
+            animation: fadeInDropdown 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        @keyframes fadeInDropdown {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .mega-menu .dropdown-header {
+            font-family: var(--font-heading);
+            color: var(--champagne-gold);
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+            padding: 0;
+            margin-bottom: 16px;
+        }
+
+        .mega-menu .dropdown-item {
+            font-family: var(--font-body);
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.6);
+            padding: 8px 0;
+            transition: var(--transition-fast);
+            background: transparent;
+            letter-spacing: 1px;
+        }
+
+        .mega-menu .dropdown-item:hover {
+            color: var(--champagne-gold);
+            background: transparent;
+            padding-left: 8px;
+        }
+
+        .mega-menu .mega-thumb {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            margin-bottom: 12px;
+        }
+
+        .mega-menu .mega-title {
+            font-family: var(--font-heading);
+            color: var(--warm-white);
+            font-size: 1rem;
+        }
+
+        /* ==========================================
+                   DROPDOWN MENU CUSTOM
+                   ========================================== */
+        .dropdown-menu.luxury-dropdown {
+            background: rgba(10, 10, 10, 0.98);
+            backdrop-filter: blur(20px);
+            border: 1px solid var(--glass-border);
+            border-radius: 0;
+            margin-top: 8px;
+            padding: 16px 0;
+        }
+
+        .dropdown-menu.luxury-dropdown .dropdown-item {
+            font-family: var(--font-body);
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.6);
+            padding: 8px 24px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: var(--transition-fast);
+        }
+
+        .dropdown-menu.luxury-dropdown .dropdown-item:hover {
+            background: transparent;
+            color: var(--champagne-gold);
+            padding-left: 30px;
+        }
+
+        /* ==========================================
+                   HERO SECTION
+                   ========================================== */
+        .about-hero {
+            position: relative;
+            height: 90vh;
+            min-height: 650px;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            background: var(--jet-black);
+        }
+
+        .about-hero .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+
+        .about-hero .hero-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.35;
+        }
+
+        .about-hero .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg,
+                    rgba(10, 10, 10, 0.92) 0%,
+                    rgba(10, 10, 10, 0.4) 50%,
+                    rgba(10, 10, 10, 0.85) 100%);
+            z-index: 2;
+        }
+
+        .about-hero .hero-content {
+            position: relative;
+            z-index: 3;
+            width: 100%;
+        }
+
+        .about-hero .hero-tagline {
+            font-family: var(--font-editorial);
+            font-size: 1.1rem;
+            color: var(--champagne-gold);
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            animation: fadeUp 1s ease 1.5s forwards;
+        }
+
+        .about-hero .hero-title {
+            font-family: var(--font-heading);
+            font-size: clamp(3rem, 7vw, 6rem);
+            font-weight: 700;
+            line-height: 1.1;
+            color: var(--warm-white);
+            margin-bottom: 1.5rem;
+            opacity: 0;
+            animation: fadeUp 1s ease 1.7s forwards;
+        }
+
+        .about-hero .hero-desc {
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            font-weight: 300;
+            color: rgba(255, 255, 255, 0.6);
+            max-width: 600px;
+            line-height: 1.8;
+            margin-bottom: 2.5rem;
+            opacity: 0;
+            animation: fadeUp 1s ease 1.9s forwards;
+        }
+
+        .about-hero .hero-cta {
+            opacity: 0;
+            animation: fadeUp 1s ease 2.1s forwards;
+        }
+
+        /* Hero Floating */
+        .hero-floating {
+            position: absolute;
+            z-index: 3;
+            pointer-events: none;
+        }
+
+        .hero-floating-1 {
+            top: 15%;
+            right: 10%;
+            width: 60px;
+            height: 60px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-radius: 50%;
+            animation: floatAnim 6s ease-in-out infinite;
+        }
+
+        .hero-floating-2 {
+            bottom: 25%;
+            right: 20%;
+            width: 30px;
+            height: 30px;
+            background: rgba(212, 175, 55, 0.1);
+            border-radius: 50%;
+            animation: floatAnim 8s ease-in-out infinite 2s;
+        }
+
+        .hero-floating-3 {
+            top: 30%;
+            left: 8%;
+            width: 2px;
+            height: 100px;
+            background: linear-gradient(180deg, transparent, rgba(212, 175, 55, 0.3), transparent);
+            animation: floatAnim 5s ease-in-out infinite 1s;
+        }
+
+        .hero-floating-4 {
+            bottom: 15%;
+            left: 15%;
+            font-family: var(--font-editorial);
+            font-size: 12rem;
+            font-weight: 300;
+            color: rgba(255, 255, 255, 0.03);
+            line-height: 1;
+            letter-spacing: 20px;
+            user-select: none;
+        }
+
+        @keyframes floatAnim {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        @keyframes fadeUp {
+            0% {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Scroll Indicator */
+        .scroll-indicator {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 4;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            opacity: 0;
+            animation: fadeUp 1s ease 2.5s forwards;
+        }
+
+        .scroll-indicator span {
+            font-family: var(--font-body);
+            font-size: 0.65rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.4);
+        }
+
+        .scroll-mouse {
+            width: 24px;
+            height: 38px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 12px;
+            position: relative;
+        }
+
+        .scroll-mouse::after {
+            content: '';
+            position: absolute;
+            top: 8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 3px;
+            height: 8px;
+            background: var(--champagne-gold);
+            border-radius: 2px;
+            animation: scrollMouse 2s ease infinite;
+        }
+
+        @keyframes scrollMouse {
+            0% {
+                opacity: 1;
+                transform: translateX(-50%) translateY(0);
+            }
+            100% {
+                opacity: 0;
+                transform: translateX(-50%) translateY(12px);
+            }
+        }
+
+        /* ==========================================
+                   OUR STORY
+                   ========================================== */
+        .our-story {
+            background: var(--jet-black);
+            position: relative;
+        }
+
+        .story-image-wrapper {
+            position: relative;
+            overflow: hidden;
+            height: 650px;
+        }
+
+        .story-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 1.5s ease;
+        }
+
+        .story-image-wrapper:hover img {
+            transform: scale(1.05);
+        }
+
+        .story-image-wrapper .image-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(10, 10, 10, 0.6), transparent 60%);
+        }
+
+        .story-year-badge {
+            position: absolute;
+            bottom: 40px;
+            left: 40px;
+            font-family: var(--font-heading);
+            font-size: 8rem;
+            font-weight: 700;
+            color: rgba(212, 175, 55, 0.12);
+            line-height: 1;
+            pointer-events: none;
+        }
+
+        .story-content-block {
+            padding: 40px 20px;
+        }
+
+        .story-content-block .story-label {
+            font-family: var(--font-body);
+            font-size: 0.7rem;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            color: var(--dark-grey);
+            margin-bottom: 1rem;
+        }
+
+        .story-content-block .story-heading {
+            font-family: var(--font-heading);
+            font-size: 3rem;
+            font-weight: 600;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+        }
+
+        .story-content-block .story-text {
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            font-weight: 300;
+            color: var(--dark-grey);
+            line-height: 1.9;
+            margin-bottom: 1.5rem;
+        }
+
+        .story-signature {
+            font-family: var(--font-editorial);
+            font-size: 1.5rem;
+            font-style: italic;
+            color: var(--champagne-gold);
+        }
+
+        /* ==========================================
+                   HERITAGE TIMELINE
+                   ========================================== */
+        .heritage-timeline {
+            background: var(--matte-black);
+            position: relative;
+        }
+
+        .timeline-container {
+            position: relative;
+            padding: 40px 0;
+        }
+
+        .timeline-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 2px;
+            height: 100%;
+            background: linear-gradient(180deg, transparent, rgba(212, 175, 55, 0.3), transparent);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 60px;
+        }
+
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .timeline-item .timeline-card {
+            background: var(--jet-black);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            transition: var(--transition-fast);
+            position: relative;
+            width: 45%;
+        }
+
+        .timeline-item .timeline-card:hover {
+            border-color: rgba(212, 175, 55, 0.3);
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-luxury);
+        }
+
+        .timeline-item:nth-child(odd) .timeline-card {
+            margin-left: auto;
+        }
+
+        .timeline-item:nth-child(even) .timeline-card {
+            margin-right: auto;
+        }
+
+        .timeline-item .timeline-dot {
+            position: absolute;
+            top: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: var(--champagne-gold);
+            border: 4px solid var(--matte-black);
+            z-index: 2;
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .timeline-card .tl-year {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--champagne-gold);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .timeline-card .tl-title {
+            font-family: var(--font-body);
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--warm-white);
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .timeline-card .tl-desc {
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            color: var(--dark-grey);
+            line-height: 1.7;
+            margin-bottom: 0;
+        }
+
+        .timeline-card .tl-icon {
+            font-size: 1.5rem;
+            color: rgba(212, 175, 55, 0.2);
+            margin-bottom: 12px;
+        }
+
+        /* ==========================================
+                   MISSION & VALUES
+                   ========================================== */
+        .values-section {
+            background: var(--jet-black);
+        }
+
+        .value-card {
+            background: var(--matte-black);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 40px 30px;
+            text-align: center;
+            transition: var(--transition-smooth);
+            height: 100%;
+        }
+
+        .value-card:hover {
+            border-color: rgba(212, 175, 55, 0.3);
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 0 20px rgba(212, 175, 55, 0.1);
+        }
+
+        .value-card .value-icon {
+            font-size: 3rem;
+            color: var(--champagne-gold);
+            margin-bottom: 1.5rem;
+            display: block;
+            opacity: 0.8;
+            transition: var(--transition-fast);
+        }
+
+        .value-card:hover .value-icon {
+            opacity: 1;
+            transform: scale(1.1);
+        }
+
+        .value-card .value-number {
+            font-family: var(--font-heading);
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--champagne-gold);
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+        }
+
+        .value-card .value-name {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--warm-white);
+            margin-bottom: 0.8rem;
+        }
+
+        .value-card .value-desc {
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            color: var(--dark-grey);
+            line-height: 1.7;
+        }
+
+        /* ==========================================
+                   MASTER WATCHMAKERS
+                   ========================================== */
+        .team-section {
+            background: var(--matte-black);
+        }
+
+        .team-card {
+            background: var(--jet-black);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            overflow: hidden;
+            transition: var(--transition-smooth);
+            height: 100%;
+        }
+
+        .team-card:hover {
+            border-color: rgba(212, 175, 55, 0.3);
+            transform: translateY(-6px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .team-card .team-image {
+            height: 350px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .team-card .team-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 1s ease;
+        }
+
+        .team-card:hover .team-image img {
+            transform: scale(1.08);
+        }
+
+        .team-card .team-image .team-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 20px;
+            background: linear-gradient(180deg, transparent, rgba(10, 10, 10, 0.9));
+        }
+
+        .team-card .team-image .team-specialty {
+            font-family: var(--font-body);
+            font-size: 0.65rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--champagne-gold);
+        }
+
+        .team-card .team-body {
+            padding: 24px;
+        }
+
+        .team-card .team-name {
+            font-family: var(--font-heading);
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--warm-white);
+            margin-bottom: 4px;
+        }
+
+        .team-card .team-role {
+            font-family: var(--font-body);
+            font-size: 0.75rem;
+            color: var(--dark-grey);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .team-card .team-bio {
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            color: var(--dark-grey);
+            line-height: 1.7;
+            margin-bottom: 16px;
+        }
+
+        .team-card .team-social {
+            display: flex;
+            gap: 12px;
+        }
+
+        .team-card .team-social a {
+            width: 34px;
+            height: 34px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--dark-grey);
+            font-size: 0.9rem;
+            transition: var(--transition-fast);
+        }
+
+        .team-card .team-social a:hover {
+            border-color: var(--champagne-gold);
+            color: var(--champagne-gold);
+        }
+
+        /* ==========================================
+                   STATS / COUNTERS
+                   ========================================== */
+        .about-stats {
+            background: var(--jet-black);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-stats::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y="80" font-size="160" opacity="0.02" font-family="serif">L</text></svg>') repeat;
+            background-size: 200px;
+            opacity: 0.5;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .stat-item .stat-icon {
+            font-size: 2rem;
+            color: rgba(212, 175, 55, 0.2);
+            margin-bottom: 1.5rem;
+        }
+
+        .stat-item .stat-number {
+            font-family: var(--font-heading);
+            font-size: 4rem;
+            font-weight: 700;
+            color: var(--champagne-gold);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .stat-item .stat-number .suffix {
+            font-size: 2rem;
+        }
+
+        .stat-item .stat-label {
+            font-family: var(--font-body);
+            font-size: 0.75rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--dark-grey);
+        }
+
+        /* ==========================================
+                   TESTIMONIAL
+                   ========================================== */
+        .about-testimonial {
+            background: var(--matte-black);
+        }
+
+        .featured-testimonial {
+            background: var(--jet-black);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 60px;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .featured-testimonial::before {
+            content: '\201C';
+            font-family: var(--font-heading);
+            font-size: 8rem;
+            color: rgba(212, 175, 55, 0.08);
+            position: absolute;
+            top: -10px;
+            left: 30px;
+            line-height: 1;
+        }
+
+        .featured-testimonial .testimonial-quote {
+            font-family: var(--font-editorial);
+            font-size: 1.4rem;
+            font-style: italic;
+            color: rgba(255, 255, 255, 0.85);
+            line-height: 1.9;
+            margin-bottom: 2rem;
+        }
+
+        .featured-testimonial .testimonial-stars {
+            color: var(--champagne-gold);
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .featured-testimonial .testimonial-author {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+        }
+
+        .featured-testimonial .author-avatar {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .featured-testimonial .author-name {
+            font-family: var(--font-body);
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--warm-white);
+            margin-bottom: 2px;
+            text-align: left;
+        }
+
+        .featured-testimonial .author-title {
+            font-family: var(--font-body);
+            font-size: 0.75rem;
+            color: var(--dark-grey);
+            letter-spacing: 1px;
+            text-align: left;
+        }
+
+        /* ==========================================
+                   NEWSLETTER
+                   ========================================== */
+        .newsletter-section {
+            background: var(--matte-black);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .newsletter-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(ellipse at 30% 50%, rgba(212, 175, 55, 0.05) 0%, transparent 70%);
+        }
+
+        .newsletter-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .newsletter-form .form-control {
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 0;
+            padding: 16px 0;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            color: var(--warm-white);
+            transition: var(--transition-fast);
+        }
+
+        .newsletter-form .form-control:focus {
+            box-shadow: none;
+            border-bottom-color: var(--champagne-gold);
+            background: transparent;
+        }
+
+        .newsletter-form .form-control::placeholder {
+            color: rgba(255, 255, 255, 0.3);
+            font-weight: 300;
+        }
+
+        .newsletter-form .form-control.is-invalid {
+            border-bottom-color: #dc3545;
+        }
+
+        .newsletter-form .form-control.is-valid {
+            border-bottom-color: var(--champagne-gold);
+        }
+
+        .newsletter-form .invalid-feedback {
+            font-size: 0.7rem;
+            letter-spacing: 1px;
+        }
+
+        /* ==========================================
+                   FOOTER
+                   ========================================== */
+        .luxury-footer {
+            background: var(--jet-black);
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 80px;
+        }
+
+        .luxury-footer .footer-brand {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--warm-white);
+            letter-spacing: 6px;
+            display: block;
+            margin-bottom: 1.5rem;
+        }
+
+        .luxury-footer .footer-brand span {
+            color: var(--champagne-gold);
+        }
+
+        .luxury-footer .footer-desc {
+            font-family: var(--font-editorial);
+            font-size: 1rem;
+            color: var(--dark-grey);
+            line-height: 1.8;
+            max-width: 320px;
+        }
+
+        .luxury-footer .footer-heading {
+            font-family: var(--font-body);
+            font-size: 0.7rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--warm-white);
+            margin-bottom: 1.5rem;
+        }
+
+        .luxury-footer .footer-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .luxury-footer .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .luxury-footer .footer-links a {
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            color: var(--dark-grey);
+            transition: var(--transition-fast);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .luxury-footer .footer-links a:hover {
+            color: var(--champagne-gold);
+            padding-left: 4px;
+        }
+
+        .luxury-footer .social-links {
+            display: flex;
+            gap: 16px;
+        }
+
+        .luxury-footer .social-links a {
+            width: 44px;
+            height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--dark-grey);
+            font-size: 1.1rem;
+            transition: var(--transition-fast);
+        }
+
+        .luxury-footer .social-links a:hover {
+            border-color: var(--champagne-gold);
+            color: var(--champagne-gold);
+            transform: translateY(-3px);
+        }
+
+        .luxury-footer .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 24px 0;
+            margin-top: 60px;
+        }
+
+        .luxury-footer .footer-bottom p {
+            font-family: var(--font-body);
+            font-size: 0.75rem;
+            color: var(--dark-grey);
+            letter-spacing: 1px;
+            margin: 0;
+        }
+
+        .luxury-footer .footer-bottom a {
+            color: var(--champagne-gold);
+        }
+
+        /* ==========================================
+                   BACK TO TOP
+                   ========================================== */
+        .back-to-top {
+            position: fixed;
+            bottom: 40px;
+            right: 40px;
+            width: 50px;
+            height: 50px;
+            background: rgba(212, 175, 55, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            color: var(--champagne-gold);
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(20px);
+            transition: var(--transition-fast);
+            cursor: pointer;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .back-to-top:hover {
+            background: var(--champagne-gold);
+            color: var(--jet-black);
+        }
+
+        /* ==========================================
+                   SEARCH POPUP
+                   ========================================== */
+        .search-popup {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(10, 10, 10, 0.98);
+            z-index: 10001;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition-smooth);
+        }
+
+        .search-popup.open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .search-popup .search-close {
+            position: absolute;
+            top: 40px;
+            right: 40px;
+            width: 50px;
+            height: 50px;
+            background: none;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--warm-white);
+            font-size: 1.5rem;
+            cursor: pointer;
+            transition: var(--transition-fast);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .search-popup .search-close:hover {
+            border-color: var(--champagne-gold);
+            color: var(--champagne-gold);
+        }
+
+        .search-popup .search-form-wrapper {
+            width: 100%;
+            max-width: 600px;
+            padding: 0 20px;
+        }
+
+        .search-popup .search-input-group {
+            display: flex;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+            transition: var(--transition-fast);
+        }
+
+        .search-popup .search-input-group:focus-within {
+            border-bottom-color: var(--champagne-gold);
+        }
+
+        .search-popup .search-input-group .search-icon {
+            font-size: 1.5rem;
+            color: var(--dark-grey);
+            padding: 16px 0;
+            margin-right: 16px;
+        }
+
+        .search-popup .search-input-group input {
+            flex: 1;
+            background: none;
+            border: none;
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            color: var(--warm-white);
+            padding: 16px 0;
+            outline: none;
+        }
+
+        .search-popup .search-input-group input::placeholder {
+            color: rgba(255, 255, 255, 0.15);
+        }
+
+        .search-popup .search-hint {
+            font-family: var(--font-body);
+            font-size: 0.75rem;
+            color: var(--dark-grey);
+            margin-top: 20px;
+            letter-spacing: 2px;
+        }
+
+        /* ==========================================
+                   TOAST NOTIFICATION
+                   ========================================== */
+        .luxury-toast {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%) translateY(80px);
+            background: var(--matte-black);
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(20px);
+            padding: 16px 32px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            z-index: 99999;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition-smooth);
+            min-width: 320px;
+        }
+
+        .luxury-toast.show {
+            opacity: 1;
+            visibility: visible;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        .luxury-toast .toast-icon {
+            color: var(--champagne-gold);
+            font-size: 1.2rem;
+        }
+
+        .luxury-toast .toast-text {
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            color: var(--warm-white);
+            flex: 1;
+        }
+
+        .luxury-toast .toast-close {
+            background: none;
+            border: none;
+            color: var(--dark-grey);
+            cursor: pointer;
+            font-size: 1rem;
+            padding: 4px;
+        }
+
+        /* ==========================================
+                   SCROLL REVEAL ANIMATIONS
+                   ========================================== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(60px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .reveal-left {
+            opacity: 0;
+            transform: translateX(-60px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal-left.revealed {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .reveal-right {
+            opacity: 0;
+            transform: translateX(60px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal-right.revealed {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .reveal-scale {
+            opacity: 0;
+            transform: scale(0.9);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal-scale.revealed {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        body.no-scroll {
+            overflow: hidden;
+        }
+
+        /* ==========================================
+                   RESPONSIVE
+                   ========================================== */
+        @media (max-width: 1199.98px) {
+            .section-title {
+                font-size: 2.8rem;
+            }
+            .story-image-wrapper {
+                height: 500px;
+            }
+        }
+
+        @media (max-width: 991.98px) {
+            .section-padding {
+                padding: 80px 0;
+            }
+            .section-title {
+                font-size: 2.2rem;
+            }
+            .navbar-brand.luxury-brand {
+                font-size: 1.5rem;
+            }
+            .about-hero {
+                height: 70vh;
+                min-height: 500px;
+            }
+            .story-image-wrapper {
+                height: 400px;
+            }
+            .story-content-block {
+                padding: 30px 0;
+            }
+            .story-content-block .story-heading {
+                font-size: 2rem;
+            }
+            .timeline-container::before {
+                left: 30px;
+            }
+            .timeline-item .timeline-card {
+                width: calc(100% - 60px);
+                margin-left: 60px !important;
+            }
+            .timeline-item .timeline-dot {
+                left: 30px;
+            }
+            .team-card .team-image {
+                height: 280px;
+            }
+            .stat-item .stat-number {
+                font-size: 3rem;
+            }
+            .mega-menu {
+                padding: 20px;
+            }
+        }
+
+        @media (max-width: 767.98px) {
+            .section-padding {
+                padding: 60px 0;
+            }
+            .section-title {
+                font-size: 1.8rem;
+            }
+            .section-subtitle {
+                font-size: 0.9rem;
+                letter-spacing: 4px;
+            }
+            .about-hero {
+                height: 60vh;
+                min-height: 450px;
+            }
+            .about-hero .hero-title {
+                font-size: 2.5rem;
+            }
+            .about-hero .hero-desc {
+                font-size: 0.9rem;
+            }
+            .story-image-wrapper {
+                height: 300px;
+            }
+            .story-content-block .story-heading {
+                font-size: 1.6rem;
+            }
+            .story-year-badge {
+                font-size: 5rem;
+                bottom: 20px;
+                left: 20px;
+            }
+            .timeline-card .tl-year {
+                font-size: 1.5rem;
+            }
+            .value-card {
+                padding: 30px 20px;
+            }
+            .value-card .value-name {
+                font-size: 1.2rem;
+            }
+            .team-card .team-image {
+                height: 250px;
+            }
+            .stat-item .stat-number {
+                font-size: 2.5rem;
+            }
+            .stat-item {
+                padding: 20px;
+            }
+            .featured-testimonial {
+                padding: 40px 24px;
+            }
+            .featured-testimonial .testimonial-quote {
+                font-size: 1.1rem;
+            }
+            .luxury-footer {
+                padding-top: 40px;
+            }
+            .back-to-top {
+                bottom: 20px;
+                right: 20px;
+                width: 40px;
+                height: 40px;
+            }
+            .loading-logo {
+                font-size: 2.5rem;
+                letter-spacing: 8px;
+            }
+            .search-popup .search-input-group input {
+                font-size: 1.5rem;
+            }
+            .search-popup .search-close {
+                top: 20px;
+                right: 20px;
+            }
+            .luxury-toast {
+                min-width: auto;
+                width: 90%;
+                padding: 12px 20px;
+            }
+        }
+
+        @media (max-width: 575.98px) {
+            .about-hero .hero-title {
+                font-size: 2rem;
+            }
+            .gold-btn,
+            .outline-btn {
+                padding: 14px 32px;
+                font-size: 0.7rem;
+            }
+            .story-image-wrapper {
+                height: 220px;
+            }
+            .team-card .team-image {
+                height: 220px;
+            }
+        }
+
+        /* ==========================================
+                   NAVBAR TOGGLER CUSTOM
+                   ========================================== */
+        .navbar-toggler {
+            border: none;
+            padding: 0;
+            color: var(--warm-white);
+            font-size: 1.5rem;
+        }
+
+        .navbar-toggler:focus {
+            box-shadow: none;
+        }
+
+        /* Wishlist heart active */
+        .action-btn.wishlist-active {
+            background: var(--champagne-gold) !important;
+            color: var(--jet-black) !important;
+            border-color: var(--champagne-gold) !important;
+        }
+
+        /* Shimmer text effect */
+        .shimmer-text {
+            background: linear-gradient(90deg, #d4af37 0%, #fff8e7 30%, #d4af37 60%, #b8962f 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shimmer 3s ease infinite;
+        }
+
+        @keyframes shimmer {
+            0% {
+                background-position: 0% center;
+            }
+            50% {
+                background-position: 100% center;
+            }
+            100% {
+                background-position: 0% center;
+            }
+        }
+
+        /* Section decorative divider */
+        .section-divider {
+            width: 60px;
+            height: 2px;
+            background: var(--gold-gradient);
+            margin: 0 auto 1rem;
+        }
+
+        .section-divider-start {
+            width: 60px;
+            height: 2px;
+            background: var(--gold-gradient);
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+
+
+    <!-- ==========================================
+    SEARCH POPUP
+    ========================================== -->
+    <div class="search-popup" id="searchPopup">
+        <button class="search-close" id="searchClose" aria-label="Close search"><i class="bi bi-x-lg"></i></button>
+        <div class="search-form-wrapper">
+            <div class="search-input-group">
+                <span class="search-icon"><i class="bi bi-search"></i></span>
+                <input type="text" id="searchInput" placeholder="Search timepieces..." autofocus>
+            </div>
+            <p class="search-hint">Press ESC to close &bull; Type to search</p>
+        </div>
+    </div>
+
+    <!-- ==========================================
+    TOAST NOTIFICATION
+    ========================================== -->
+    <div class="luxury-toast" id="luxuryToast">
+        <span class="toast-icon"><i class="bi bi-check-circle-fill"></i></span>
+        <span class="toast-text" id="toastText">Added to wishlist</span>
+        <button class="toast-close" id="toastClose"><i class="bi bi-x"></i></button>
+    </div>
+
+    <!-- ==========================================
+    BACK TO TOP
+    ========================================== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="bi bi-chevron-up"></i>
+    </button>
+
+    <!-- ==========================================
+    NAVBAR
+    ========================================== -->
+    <nav class="navbar navbar-expand-xl main-navbar" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand luxury-brand" href="index.html">L<span>U</span>XIRY</a>
+
+            <div class="d-flex align-items-center gap-2 d-xl-none">
+                <button class="nav-icon-btn" id="searchToggleMobile" aria-label="Search">
+                    <i class="bi bi-search"></i>
+                </button>
+                <button class="nav-icon-btn position-relative" id="cartToggleMobile" aria-label="Cart">
+                    <i class="bi bi-bag"></i>
+                    <span class="cart-badge" id="cartBadgeMobile">0</span>
+                </button>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#luxuryNavbar"
+                aria-controls="luxuryNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="bi bi-list"></i>
+            </button>
+        </div>
+
+        <div class="collapse navbar-collapse" id="luxuryNavbar">
+            <ul class="navbar-nav mx-auto">
+                <!-- Home -->
+                <li class="nav-item">
+                    <a class="nav-link luxury-link" href="index.html">Home</a>
+                </li>
+
+                <!-- Collections Mega Menu -->
+                <li class="nav-item dropdown position-static">
+                    <a class="nav-link luxury-link dropdown-toggle" href="collections.html" data-bs-toggle="dropdown"
+                    data-bs-auto-close="outside" aria-expanded="false">
+                        Collections
+                    </a>
+                    <div class="dropdown-menu mega-menu border-0 shadow-lg p-4">
+                        <div class="container">
+                            <div class="row g-4">
+                                <!-- By Style -->
+                                <div class="col-lg-3 col-md-6 border-end border-secondary border-opacity-10">
+                                    <h6 class="dropdown-header">By Style</h6>
+                                    <a class="dropdown-item" href="collections.html">Dress Watches</a>
+                                    <a class="dropdown-item" href="collections.html">Classic</a>
+                                    <a class="dropdown-item" href="collections.html">Sport</a>
+                                    <a class="dropdown-item" href="collections.html">Diver</a>
+                                    <a class="dropdown-item" href="collections.html">Chronograph</a>
+                                </div>
+                                <!-- By Movement -->
+                                <div class="col-lg-3 col-md-6 border-end border-secondary border-opacity-10">
+                                    <h6 class="dropdown-header">By Movement</h6>
+                                    <a class="dropdown-item" href="collections.html">Automatic</a>
+                                    <a class="dropdown-item" href="collections.html">Manual Wind</a>
+                                    <a class="dropdown-item" href="collections.html">Quartz</a>
+                                    <a class="dropdown-item" href="collections.html">Skeleton</a>
+                                    <a class="dropdown-item" href="collections.html">Limited Edition</a>
+                                </div>
+                                <!-- Price Range -->
+                                <div class="col-lg-3 col-md-6 border-end border-secondary border-opacity-10">
+                                    <h6 class="dropdown-header">Price Range</h6>
+                                    <a class="dropdown-item" href="collections.html">Under $5,000</a>
+                                    <a class="dropdown-item" href="collections.html">$5,000 - $15,000</a>
+                                    <a class="dropdown-item" href="collections.html">$15,000 - $50,000</a>
+                                    <a class="dropdown-item" href="collections.html">$50,000+</a>
+                                </div>
+                                <!-- Featured -->
+                                <div class="col-lg-3 col-md-6 text-center text-lg-start">
+                                    <div class="p-2 bg-black bg-opacity-50 border border-secondary border-opacity-25 shadow-sm" style="border-radius: 15px 15px 40px 15px; overflow: hidden;">
+                                        <img src="https://images.unsplash.com/photo-1609587312208-cea54be969e7?w=400&auto=format&fit=crop&q=60"
+                                        alt="Luxury Watch" class="w-100 object-fit-cover mb-3" style="height: 140px; border-radius: 12px 12px 0 0;">
+                                        <div class="px-2 pb-2">
+                                            <div class="mega-title text-light fw-bold font-serif fs-6 mb-1">New Chronograph Collection</div>
+                                            <small class="text-secondary" style="font-size: 0.75rem;">Discover precision timing</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- New Arrivals -->
+                <li class="nav-item">
+                    <a class="nav-link luxury-link" href="new-arrivals.html">New Arrivals</a>
+                </li>
+
+                <!-- Pages Dropdown -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link luxury-link dropdown-toggle active" href="about.html" data-bs-toggle="dropdown"
+                    aria-expanded="false">
+                        Pages
+                    </a>
+                    <ul class="dropdown-menu luxury-dropdown">
+                        <li><a class="dropdown-item active" href="about.html">About Us</a></li>
+
+                        <li><a class="dropdown-item" href="contact.html">Contact</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+            <!-- Nav Icons Right -->
+            <div class="d-flex align-items-center gap-1 d-none d-xl-flex">
+                <button class="nav-icon-btn" id="searchToggle" aria-label="Search">
+                    <i class="bi bi-search"></i>
+                </button>
+                <button class="nav-icon-btn" aria-label="Wishlist" id="wishlistNavBtn">
+                    <i class="bi bi-heart"></i>
+                </button>
+                <button class="nav-icon-btn position-relative" aria-label="Cart" id="cartNavBtn">
+                    <i class="bi bi-bag"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <button class="nav-icon-btn" aria-label="User">
+                    <i class="bi bi-person"></i>
+                </button>
+                <div class="dropdown d-inline-block">
+                    <button class="nav-icon-btn dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                        EN
+                    </button>
+                    <ul class="dropdown-menu luxury-dropdown dropdown-menu-end">
+                        <li><a class="dropdown-item" href="#">English</a></li>
+                        <li><a class="dropdown-item" href="#">French</a></li>
+                        <li><a class="dropdown-item" href="#">German</a></li>
+                        <li><a class="dropdown-item" href="#">Italian</a></li>
+                        <li><a class="dropdown-item" href="#">Japanese</a></li>
+                    </ul>
+                </div>
+                <div class="dropdown d-inline-block">
+                    <button class="nav-icon-btn dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="bi bi-currency-dollar"></i>
+                    </button>
+                    <ul class="dropdown-menu luxury-dropdown dropdown-menu-end">
+                        <li><a class="dropdown-item" href="#">USD ($)</a></li>
+                        <li><a class="dropdown-item" href="#">EUR (€)</a></li>
+                        <li><a class="dropdown-item" href="#">GBP (£)</a></li>
+                        <li><a class="dropdown-item" href="#">CHF (Fr)</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- ==========================================
+HERO SECTION
+========================================== -->
+<section class="about-hero" id="hero">
+    <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1620625515032-6ed0c1790c75?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8THV4aXJ5JTIwSGVyaXRhZ2UlMjB3YXRjaHxlbnwwfHwwfHx8MA%3D%3D"
+        alt="Luxiry Watchmaking Heritage">
+    </div>
+    <div class="hero-overlay"></div>
+
+    <!-- Floating Elements -->
+    <div class="hero-floating hero-floating-1"></div>
+    <div class="hero-floating hero-floating-2"></div>
+    <div class="hero-floating hero-floating-3"></div>
+    <div class="hero-floating hero-floating-4">1854</div>
+
+    <div class="container hero-content">
+        <div class="row">
+            <div class="col-lg-8">
+                <p class="hero-tagline">Our Legacy</p>
+                <h1 class="hero-title">
+                    Crafting <span class="shimmer-text">Timeless</span><br>
+                    <span class="gold-text">Heritage</span>
+                </h1>
+                <p class="hero-desc">
+                    Since 1854, Luxiry has stood as a beacon of Swiss watchmaking excellence. 
+                    Discover the story behind our passion for precision, our dedication to artistry, 
+                    and our commitment to creating timepieces that transcend generations.
+                </p>
+                <div class="hero-cta d-flex flex-wrap gap-3">
+                    <a href="#our-story" class="gold-btn">Discover Our Story</a>
+                    <a href="#values" class="outline-btn">Our Values</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!-- ==========================================
+OUR STORY
+========================================== -->
+<section class="our-story section-padding" id="our-story">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-6">
+                <div class="story-image-wrapper reveal-left">
+                    <img src="https://images.unsplash.com/photo-1677769235840-32212e59970f?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fEx1eGlyeSUyMEhlcml0YWdlJTIwd2F0Y2h8ZW58MHx8MHx8fDA%3D"
+                    alt="Luxiry Watch Craftsmanship" loading="lazy">
+                    <div class="image-overlay"></div>
+                    <div class="story-year-badge">1854</div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="story-content-block reveal-right">
+                    <p class="story-label">Our Heritage</p>
+                    <div class="section-divider-start"></div>
+                    <h2 class="story-heading">A Legacy of<br><span class="gold-text">Precision &amp; Art</span></h2>
+                    <p class="story-text">
+                        Founded in 1854 in the heart of the Swiss Jura mountains, Luxiry has been crafting
+                        exceptional timepieces for over 170 years. Each watch is a testament to our unwavering
+                        commitment to precision, artistry, and the relentless pursuit of horological perfection.
+                    </p>
+                    <p class="story-text">
+                        From our master watchmakers who painstakingly assemble each movement by hand,
+                        to our designers who draw inspiration from the timeless elegance of nature —
+                        every Luxiry timepiece carries the soul of its creator and the spirit of Swiss innovation.
+                    </p>
+                    <p class="story-text">
+                        Today, our timepieces grace the wrists of discerning collectors, world leaders,
+                        and connoisseurs who recognize that a Luxiry is more than a watch — it is a
+                        legacy to be passed down through generations.
+                    </p>
+                    <div class="d-flex align-items-center gap-4 flex-wrap">
+                        <a href="collections.html" class="gold-btn">Explore Our Collections</a>
+                        <span class="story-signature">&mdash; F. Lumière, Founder</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+HERITAGE TIMELINE
+========================================== -->
+<section class="heritage-timeline section-padding" id="timeline">
+    <div class="container">
+        <div class="text-center mb-5 reveal">
+            <p class="section-subtitle">Our Journey</p>
+            <h2 class="section-title">170 Years of <span class="gold-text">Mastery</span></h2>
+            <p class="text-secondary" style="max-width:500px;margin:0 auto;font-size:0.95rem;">
+                From a small workshop in La Chaux-de-Fonds to a globally recognized Maison of haute horlogerie.
+            </p>
+        </div>
+
+        <div class="timeline-container">
+            <!-- 1854 -->
+            <div class="timeline-item reveal">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="tl-icon"><i class="bi bi-pencil"></i></div>
+                    <div class="tl-year">1854</div>
+                    <div class="tl-title">Foundation of Luxiry</div>
+                    <p class="tl-desc">François Lumière establishes Luxiry in La Chaux-de-Fonds, Switzerland. The first workshop produces 12 pocket watches in its inaugural year, each assembled entirely by hand.</p>
+                </div>
+            </div>
+
+            <!-- 1889 -->
+            <div class="timeline-item reveal" style="transition-delay:0.1s;">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="tl-icon"><i class="bi bi-award"></i></div>
+                    <div class="tl-year">1889</div>
+                    <div class="tl-title">First International Recognition</div>
+                    <p class="tl-desc">Luxiry receives its first gold medal at the Paris World's Fair for precision chronometry, establishing the brand's reputation for accuracy and reliability.</p>
+                </div>
+            </div>
+
+            <!-- 1901 -->
+            <div class="timeline-item reveal" style="transition-delay:0.2s;">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="tl-icon"><i class="bi bi-gear"></i></div>
+                    <div class="tl-year">1901</div>
+                    <div class="tl-title">First Patented Movement</div>
+                    <p class="tl-desc">Revolutionary calibre with 28 jewels and 72-hour power reserve. The Calibre L01 sets new standards for reliability and becomes the foundation of modern Luxiry movements.</p>
+                </div>
+            </div>
+
+            <!-- 1935 -->
+            <div class="timeline-item reveal" style="transition-delay:0.3s;">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="tl-icon"><i class="bi bi-watch"></i></div>
+                    <div class="tl-year">1935</div>
+                    <div class="tl-title">First Wristwatch Collection</div>
+                    <p class="tl-desc">Luxiry launches its first dedicated wristwatch collection, the "Art Déco" series, featuring elegant rectangular cases and hand-guilloché dials.</p>
+                </div>
+            </div>
+
+            <!-- 1965 -->
+            <div class="timeline-item reveal" style="transition-delay:0.4s;">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="tl-icon"><i class="bi bi-stopwatch"></i></div>
+                    <div class="tl-year">1965</div>
+                    <div class="tl-title">Chronograph Mastery</div>
+                    <p class="tl-desc">Introduction of the iconic Chronomatic movement — a high-beat chronograph calibre that remains in production to this day, celebrated for its precision and robustness.</p>
+                </div>
+            </div>
+
+            <!-- 1990 -->
+            <div class="timeline-item reveal" style="transition-delay:0.5s;">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="tl-icon"><i class="bi bi-gem"></i></div>
+                    <div class="tl-year">1990</div>
+                    <div class="tl-title">Haute Horlogerie Recognition</div>
+                    <p class="tl-desc">Luxiry is officially recognized as a "Maison d'Haute Horlogerie" by the Swiss watch industry, a testament to its mastery of complex complications and finishing.</p>
+                </div>
+            </div>
+
+            <!-- 2024 -->
+            <div class="timeline-item reveal" style="transition-delay:0.6s;">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card">
+                    <div class="tl-icon"><i class="bi bi-rocket-takeoff"></i></div>
+                    <div class="tl-year">2024</div>
+                    <div class="tl-title">The Horizon Collection</div>
+                    <p class="tl-desc">Launch of the Horizon collection — fusing traditional hand-craftsmanship with cutting-edge materials and contemporary design, marking a new chapter in Luxiry's storied history.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+MISSION & VALUES
+========================================== -->
+<section class="values-section section-padding" id="values">
+    <div class="container">
+        <div class="text-center mb-5 reveal">
+            <p class="section-subtitle">Our Ethos</p>
+            <h2 class="section-title">Mission &amp; <span class="gold-text">Values</span></h2>
+            <p class="text-secondary" style="max-width:550px;margin:0 auto;font-size:0.95rem;">
+                Four core pillars that guide every timepiece we create, every relationship we build, and every moment we celebrate.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6">
+                <div class="value-card reveal">
+                    <span class="value-icon"><i class="bi bi-tree"></i></span>
+                    <p class="value-number">01</p>
+                    <h4 class="value-name">Heritage</h4>
+                    <p class="value-desc">Rooted in 170 years of Swiss watchmaking tradition, we honor the techniques and craftsmanship passed down through six generations of master artisans.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="value-card reveal" style="transition-delay:0.1s;">
+                    <span class="value-icon"><i class="bi bi-crosshair"></i></span>
+                    <p class="value-number">02</p>
+                    <h4 class="value-name">Precision</h4>
+                    <p class="value-desc">Every Luxiry movement undergoes rigorous testing and certification. We accept nothing less than chronometer-grade accuracy in every timepiece.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="value-card reveal" style="transition-delay:0.2s;">
+                    <span class="value-icon"><i class="bi bi-lightbulb"></i></span>
+                    <p class="value-number">03</p>
+                    <h4 class="value-name">Innovation</h4>
+                    <p class="value-desc">While respecting tradition, we continuously push boundaries — developing new materials, complications, and manufacturing techniques that redefine what a luxury watch can be.</p>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="value-card reveal" style="transition-delay:0.3s;">
+                    <span class="value-icon"><i class="bi bi-star"></i></span>
+                    <p class="value-number">04</p>
+                    <h4 class="value-name">Excellence</h4>
+                    <p class="value-desc">From the selection of raw materials to the final polish, every detail matters. Our commitment to excellence is why Luxiry timepieces are cherished heirlooms.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+MASTER WATCHMAKERS
+========================================== -->
+<section class="team-section section-padding" id="masters">
+    <div class="container">
+        <div class="text-center mb-5 reveal">
+            <p class="section-subtitle">The Artisans</p>
+            <h2 class="section-title">Master <span class="gold-text">Watchmakers</span></h2>
+            <p class="text-secondary" style="max-width:500px;margin:0 auto;font-size:0.95rem;">
+                Behind every Luxiry timepiece stands a master artisan whose skill and passion transform raw materials into works of art.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="team-card reveal">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0"
+                        alt="Master Watchmaker" loading="lazy">
+                        <div class="team-overlay">
+                            <span class="team-specialty">Movement Assembly</span>
+                        </div>
+                    </div>
+                    <div class="team-body">
+                        <h4 class="team-name">Henri Moreau</h4>
+                        <p class="team-role">Master Watchmaker — 38 Years</p>
+                        <p class="team-bio">A third-generation watchmaker, Henri has assembled over 5,000 movements by hand. His specialty lies in regulating tourbillons and perpetual calendars.</p>
+                        <div class="team-social">
+                            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="team-card reveal" style="transition-delay:0.1s;">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0"
+                        alt="Master Engraver" loading="lazy">
+                        <div class="team-overlay">
+                            <span class="team-specialty">Hand Engraving</span>
+                        </div>
+                    </div>
+                    <div class="team-body">
+                        <h4 class="team-name">Isabelle Clément</h4>
+                        <p class="team-role">Master Engraver &amp; Decorator — 26 Years</p>
+                        <p class="team-bio">Isabelle's hands create the intricate guilloché patterns and hand-engraved bridges that distinguish Luxiry's finest movements. Each piece takes weeks to complete.</p>
+                        <div class="team-social">
+                            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="team-card reveal" style="transition-delay:0.2s;">
+                    <div class="team-image">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0"
+                        alt="Master Dial Maker" loading="lazy">
+                        <div class="team-overlay">
+                            <span class="team-specialty">Dial Craftsmanship</span>
+                        </div>
+                    </div>
+                    <div class="team-body">
+                        <h4 class="team-name">Marcus Weber</h4>
+                        <p class="team-role">Dial Artisan &amp; Enameller — 31 Years</p>
+                        <p class="team-bio">Marcus specializes in grand feu enamel dials and precious stone setting. His dials have adorned limited editions auctioned at Christie's and Sotheby's.</p>
+                        <div class="team-social">
+                            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+STATS / COUNTERS
+========================================== -->
+<section class="about-stats section-padding">
+    <div class="container">
+        <div class="text-center mb-5 reveal">
+            <p class="section-subtitle">By the Numbers</p>
+            <h2 class="section-title">The Luxiry <span class="gold-text">Legacy</span></h2>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6">
+                <div class="stat-item reveal">
+                    <div class="stat-icon"><i class="bi bi-calendar-check"></i></div>
+                    <div class="stat-number"><span class="counter" data-target="170">0</span><span class="suffix">+</span></div>
+                    <div class="stat-label">Years of Excellence</div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="stat-item reveal" style="transition-delay:0.1s;">
+                    <div class="stat-icon"><i class="bi bi-gear"></i></div>
+                    <div class="stat-number"><span class="counter" data-target="85">0</span><span class="suffix">K</span></div>
+                    <div class="stat-label">Timepieces Crafted</div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="stat-item reveal" style="transition-delay:0.2s;">
+                    <div class="stat-icon"><i class="bi bi-award"></i></div>
+                    <div class="stat-number"><span class="counter" data-target="43">0</span><span class="suffix"></span></div>
+                    <div class="stat-label">International Awards</div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+                <div class="stat-item reveal" style="transition-delay:0.3s;">
+                    <div class="stat-icon"><i class="bi bi-globe"></i></div>
+                    <div class="stat-number"><span class="counter" data-target="65">0</span><span class="suffix">+</span></div>
+                    <div class="stat-label">Countries Served</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+TESTIMONIAL
+========================================== -->
+<section class="about-testimonial section-padding">
+    <div class="container">
+        <div class="text-center reveal">
+            <p class="section-subtitle">A Collector's Voice</p>
+            <h2 class="section-title">What Our <span class="gold-text">Connoisseurs Say</span></h2>
+        </div>
+
+        <div class="reveal-scale" style="transition-delay:0.2s;">
+            <div class="featured-testimonial">
+                <p class="testimonial-quote">
+                    "Owning a Luxiry is not merely about possessing a timepiece — it is about connecting with a lineage of master craftsmen who have dedicated their lives to the art of horology. My Heritage Perpetual Calendar is not just the most accurate watch I own; it is the most soulful. Every time I wind it, I feel the hands of the watchmaker who assembled it 170 years after the first Luxiry left the workshop. That is the true meaning of timelessness."
+                </p>
+                <div class="testimonial-stars">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                </div>
+                <div class="testimonial-author">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80"
+                    alt="Lord Alistair Finch" class="author-avatar" loading="lazy">
+                    <div>
+                        <div class="author-name">Lord Alistair Finch</div>
+                        <div class="author-title">Collector &amp; Horological Society Member</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+NEWSLETTER
+========================================== -->
+<section class="newsletter-section section-padding">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-7 text-center newsletter-content">
+                <div class="reveal">
+                    <p class="section-subtitle">Stay Connected</p>
+                    <h2 class="section-title">Join the <span class="gold-text">Luxiry Circle</span></h2>
+                    <p class="text-secondary mb-4" style="font-size:0.95rem;max-width:450px;margin:0 auto 2rem;">
+                        Subscribe to receive exclusive previews, private collection access, and invitations to our bespoke events and salon exhibitions.
+                    </p>
+
+                    <form class="newsletter-form" id="newsletterForm" novalidate>
+                        <div class="row g-3 justify-content-center">
+                            <div class="col-md-8">
+                                <input type="email" class="form-control" id="newsletterEmail"
+                                placeholder="Your email address" required>
+                                <div class="invalid-feedback text-start">Please enter a valid email address.</div>
+                            </div>
+                            <div class="col-md-4">
+                                <button type="submit" class="gold-btn w-100">
+                                    <i class="bi bi-send me-2"></i>Subscribe
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==========================================
+FOOTER
+========================================== -->
+<footer class="luxury-footer">
+    <div class="container">
+        <div class="row g-5">
+
+            <!-- Brand -->
+            <div class="col-lg-4 col-md-6">
+                <div>
+                    <span class="footer-brand">L<span>U</span>XIRY</span>
+                    <p class="footer-desc">
+                        Since 1854, Luxiry has been synonymous with Swiss watchmaking excellence.
+                        Every timepiece is a testament to our unwavering commitment to precision,
+                        artistry, and timeless elegance.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-6">
+                <div>
+                    <h5 class="footer-heading">Collections</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Heritage</a></li>
+                        <li><a href="#">Chronograph</a></li>
+                        <li><a href="#">Skeleton</a></li>
+                        <li><a href="#">Diver</a></li>
+                        <li><a href="#">Limited Edition</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Support -->
+            <div class="col-lg-2 col-md-6">
+                <div>
+                    <h5 class="footer-heading">Support</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Service Centers</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Contact -->
+            <div class="col-lg-4 col-md-6">
+                <div>
+                    <h5 class="footer-heading">Boutique</h5>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="bi bi-geo-alt me-2"></i>Rue de la Paix 24, Geneva</a></li>
+                        <li><a href="#"><i class="bi bi-telephone me-2"></i>+41 22 555 0184</a></li>
+                        <li><a href="#"><i class="bi bi-envelope me-2"></i>concierge@luxiry.swiss</a></li>
+                        <li><a href="#"><i class="bi bi-clock me-2"></i>Mon-Sat: 10:00 - 19:00</a></li>
+                    </ul>
+
+                    <div class="social-links mt-4">
+                        <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" aria-label="Twitter / X"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bottom -->
+        <div class="footer-bottom">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p>&copy; 2026 <a href="#">Luxiry</a> Swiss Luxury Watches. All rights reserved.</p>
+                </div>
+
+                <div class="col-md-6 text-md-end">
+                    <p>
+                        <a href="#" class="text-secondary me-3">Privacy</a>
+                        <a href="#" class="text-secondary me-3">Terms</a>
+                        <a href="#" class="text-secondary">Cookies</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+<!-- ==========================================
+BOOTSTRAP JS
+========================================= -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js">
+</script>
+
+<!-- ==========================================
+VANILLA JAVASCRIPT
+========================================= -->
+<script>
+    /**
+     * ==========================================
+     * LUXIRY — About Us JavaScript
+     * Premium Luxury Watch Brand
+     * ==========================================
+     */
+
+    document.addEventListener('DOMContentLoaded', function() {
+
+        // =====================================
+        // 1. LOADING SCREEN
+        // =====================================
+        (function loadingScreen() {
+            const loadingScreen = document.getElementById('loading-screen');
+            const loadingBar = document.getElementById('loading-bar');
+            const loadingPercent = document.getElementById('loading-percent');
+            let progress = 0;
+            const interval = setInterval(() => {
+                progress += Math.floor(Math.random() * 8) + 3;
+                if (progress > 100) progress = 100;
+                loadingBar.style.width = progress + '%';
+                loadingPercent.textContent = progress + '%';
+                if (progress === 100) {
+                    clearInterval(interval);
+                    setTimeout(() => {
+                        loadingScreen.classList.add('hidden');
+                        document.body.style.overflow = '';
+                        // Initialize animations after load
+                        initScrollReveal();
+                        initCounters();
+                    }, 600);
+                }
+            }, 120);
+        })();
+
+        // =====================================
+        // 2. STICKY NAVBAR
+        // =====================================
+        (function stickyNavbar() {
+            const navbar = document.getElementById('mainNavbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 80) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            });
+        })();
+
+        // =====================================
+        // 3. BACK TO TOP
+        // =====================================
+        (function backToTop() {
+            const btn = document.getElementById('backToTop');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 500) {
+                    btn.classList.add('visible');
+                } else {
+                    btn.classList.remove('visible');
+                }
+            });
+            btn.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+        })();
+
+        // =====================================
+        // 4. SEARCH POPUP
+        // =====================================
+        (function searchPopup() {
+            const popup = document.getElementById('searchPopup');
+            const openBtns = [document.getElementById('searchToggle'), document.getElementById(
+                'searchToggleMobile')];
+            const closeBtn = document.getElementById('searchClose');
+            const input = document.getElementById('searchInput');
+
+            openBtns.forEach(btn => {
+                if (btn) {
+                    btn.addEventListener('click', () => {
+                        popup.classList.add('open');
+                        document.body.classList.add('no-scroll');
+                        setTimeout(() => input.focus(), 300);
+                    });
+                }
+            });
+
+            function closeSearch() {
+                popup.classList.remove('open');
+                document.body.classList.remove('no-scroll');
+            }
+
+            closeBtn.addEventListener('click', closeSearch);
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && popup.classList.contains('open')) {
+                    closeSearch();
+                }
+            });
+
+            popup.addEventListener('click', (e) => {
+                if (e.target === popup) closeSearch();
+            });
+        })();
+
+        // =====================================
+        // 5. TOAST NOTIFICATION
+        // =====================================
+        function showToast(message) {
+            const toast = document.getElementById('luxuryToast');
+            const toastText = document.getElementById('toastText');
+            toastText.textContent = message;
+            toast.classList.add('show');
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+
+        document.getElementById('toastClose').addEventListener('click', () => {
+            document.getElementById('luxuryToast').classList.remove('show');
+        });
+
+        // =====================================
+        // 6. WISHLIST SYSTEM (localStorage)
+        // =====================================
+        let wishlist = JSON.parse(localStorage.getItem('luxiry_wishlist')) || [];
+
+        function toggleWishlist(productId) {
+            const index = wishlist.indexOf(productId);
+            if (index === -1) {
+                wishlist.push(productId);
+                showToast('Added to wishlist');
+            } else {
+                wishlist.splice(index, 1);
+                showToast('Removed from wishlist');
+            }
+            localStorage.setItem('luxiry_wishlist', JSON.stringify(wishlist));
+        }
+
+        // =====================================
+        // 7. CART SYSTEM
+        // =====================================
+        let cartCount = parseInt(localStorage.getItem('luxiry_cart')) || 0;
+
+        function addToCart(productName) {
+            cartCount++;
+            localStorage.setItem('luxiry_cart', cartCount);
+            updateCartBadge();
+            showToast(productName ? productName + ' added to cart' : 'Added to cart');
+        }
+
+        function updateCartBadge() {
+            const badges = document.querySelectorAll('.cart-badge');
+            badges.forEach(badge => {
+                badge.textContent = cartCount;
+            });
+        }
+        updateCartBadge();
+
+        document.getElementById('cartNavBtn')?.addEventListener('click', () => {
+            showToast('Cart: ' + cartCount + ' item(s)');
+        });
+
+        document.getElementById('cartToggleMobile')?.addEventListener('click', () => {
+            showToast('Cart: ' + cartCount + ' item(s)');
+        });
+
+        document.getElementById('wishlistNavBtn')?.addEventListener('click', () => {
+            showToast('Wishlist: ' + wishlist.length + ' item(s)');
+        });
+
+        // =====================================
+        // 8. COUNTER ANIMATION (IntersectionObserver)
+        // =====================================
+        function initCounters() {
+            const counters = document.querySelectorAll('.counter');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const el = entry.target;
+                        const target = parseInt(el.dataset.target);
+                        animateCounter(el, target);
+                        observer.unobserve(el);
+                    }
+                });
+            }, { threshold: 0.5 });
+
+            counters.forEach(c => observer.observe(c));
+        }
+
+        function animateCounter(el, target) {
+            let current = 0;
+            const duration = 2000;
+            const step = Math.max(1, Math.floor(target / 60));
+            const interval = setInterval(() => {
+                current += step;
+                if (current >= target) {
+                    current = target;
+                    clearInterval(interval);
+                }
+                el.textContent = current.toLocaleString();
+            }, duration / 60);
+        }
+
+        // =====================================
+        // 9. SCROLL REVEAL (IntersectionObserver)
+        // =====================================
+        function initScrollReveal() {
+            const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('revealed');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            });
+
+            revealElements.forEach(el => observer.observe(el));
+        }
+
+        // =====================================
+        // 10. NEWSLETTER VALIDATION
+        // =====================================
+        (function newsletterForm() {
+            const form = document.getElementById('newsletterForm');
+            const emailInput = document.getElementById('newsletterEmail');
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const email = emailInput.value.trim();
+                if (!email || !isValidEmail(email)) {
+                    emailInput.classList.add('is-invalid');
+                    emailInput.classList.remove('is-valid');
+                } else {
+                    emailInput.classList.remove('is-invalid');
+                    emailInput.classList.add('is-valid');
+                    showToast('Welcome to the Luxiry Circle! Check your inbox.');
+                    form.reset();
+                    setTimeout(() => emailInput.classList.remove('is-valid'), 2000);
+                }
+            });
+
+            emailInput.addEventListener('input', () => {
+                if (emailInput.classList.contains('is-invalid')) {
+                    emailInput.classList.remove('is-invalid');
+                }
+            });
+
+            function isValidEmail(email) {
+                return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+            }
+        })();
+
+        // =====================================
+        // 11. SMOOTH SCROLL FOR NAV LINKS
+        // =====================================
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href === '#') return;
+                const target = document.querySelector(href);
+                if (target) {
+                    e.preventDefault();
+                    const offset = 100;
+                    const top = target.getBoundingClientRect().top + window.scrollY - offset;
+                    window.scrollTo({ top, behavior: 'smooth' });
+
+                    // Close mobile menu if open
+                    const navbarCollapse = document.getElementById('luxuryNavbar');
+                    const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse);
+                    if (bsCollapse) {
+                        bsCollapse.hide();
+                    }
+                }
+            });
+        });
+
+        // =====================================
+        // 12. MOBILE MENU CLOSE ON RESIZE
+        // =====================================
+        window.addEventListener('resize', () => {
+            if (window.innerWidth >= 1200) {
+                const navbarCollapse = document.getElementById('luxuryNavbar');
+                if (navbarCollapse.classList.contains('show')) {
+                    const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse);
+                    if (bsCollapse) bsCollapse.hide();
+                }
+            }
+        });
+
+        // =====================================
+        // 13. LAZY LOADING FOR IMAGES
+        // =====================================
+        if ('loading' in HTMLImageElement.prototype) {
+            const images = document.querySelectorAll('img[loading="lazy"]');
+            images.forEach(img => {
+                img.src = img.src; // trigger lazy loading
+            });
+        }
+
+        console.log('%c LUXIRY — ABOUT US ', 'background:#0a0a0a;color:#d4af37;font-size:20px;padding:10px;font-weight:bold;');
+        console.log('%c Swiss Luxury Timepieces Since 1854 ', 'color:#6b6b6b;font-size:12px;');
+
+    }); // End DOMContentLoaded
+</script>
+
+</body>
+</html>
+
